@@ -1,0 +1,30 @@
+<div class="container">
+  <h2>Liste des Étudiants ({{ students.length }})</h2>
+
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Nom</th>
+        <th>Genre</th>
+        <th>Email</th>
+        <th>Résultat</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let s of students | myfilter:4">
+        <td>{{ s.Name | titlecase }}</td>
+        
+        <td>{{ s.gender | uppercase }}</td>
+        
+        <td>{{ s.email | lowercase }}</td>
+        
+        <td><strong>{{ s.resultat | uppercase }}</strong></td>
+        
+        <td>
+          <button (click)="deleteStudent(s.id)">Supprimer</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
