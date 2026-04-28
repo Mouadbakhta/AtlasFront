@@ -1,17 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { StudentForm } from './student-form';
+import { Prof } from './prof';
 
-describe('StudentForm', () => {
-  let component: StudentForm;
-  let fixture: ComponentFixture<StudentForm>;
+describe('Prof', () => {
+  let component: Prof;
+  let fixture: ComponentFixture<Prof>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [StudentForm],
+      imports: [Prof],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(StudentForm);
+    fixture = TestBed.createComponent(Prof);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });
